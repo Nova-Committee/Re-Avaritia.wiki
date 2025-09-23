@@ -9,6 +9,7 @@ Next, I will explain how to add:
      "caccda", //The color of the first layer is in hexadecimal, which is equivalent to 0xcaccda
      "9a9ca6" //The color of the second layer is in hexadecimal, which is equivalent to 0x9a9ca6
    ],
+   "inputCount": 1000, //The material count for compression in the compressor
    "timeRequired": 240, //The time required for compression in the compressor, in ticks
    "conditions": [ //Original condition judgment function, when the forge:ingots/aluminum tag does not appear, the singularity will not be loaded
      {
